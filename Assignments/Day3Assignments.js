@@ -30,8 +30,27 @@ console.log(city);
 let arr2=[...arr,1,2,3,4];
 console.log(arr2);
 
+
+//4. Create an updated copy of an object using spread.
 let updatedStudent={
     ...student,
     education:"Engineering"
 };
 console.log(updatedStudent);
+
+//5. Write a function using rest parameters to calculate the sum of multiple numbers.
+function mul(...numbers){
+    total=1;
+    for(let num of numbers){
+        total*=num;
+    }
+    return total;
+}
+console.log(mul(2,4,3));
+
+
+//6. Print a person's details using template literals.
+let fname="Akshay";
+let lname="Jadhav";
+let occupation="Developer";
+console.log(`My Full name is ${fname} ${lname} and my Occupation is ${occupation}`);
